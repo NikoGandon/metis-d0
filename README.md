@@ -8,7 +8,7 @@
 Orchestrateur multi-agents en Python où **les agents LLM proposent et des règles hors LLM décident**.
 Chaque citation extraite de PubMed, PMC Open Access ou arXiv est vérifiée **mot pour mot** dans le document source avant tout jugement sémantique ; sinon, elle est refusée.
 
-> **Périmètre de ce dépôt** : implémentation complète, testée et exécutable de **D0 (audit documentaire)**, avec son harnais d'évaluation (64 cas, cassettes rejouables sans réseau), son API FastAPI et son packaging Docker. La partie **D1 (Forge d'outils en sandbox)** reste en développement privé.
+> **Périmètre & origine de ce dépôt** : instantané public extrait du dépôt de travail privé **Mêtis V2.2**, contenant l'implémentation complète, testée et exécutable de **D0 (audit documentaire)**, son harnais d'évaluation (64 cas, cassettes rejouables sans réseau), son API FastAPI et son packaging Docker. La partie **D1 (Forge d'outils en sandbox)** reste en développement privé.
 
 ---
 
