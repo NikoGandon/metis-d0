@@ -1,0 +1,596 @@
+{
+  "resume": {
+    "date": "2026-11-28",
+    "protocole": "Relecture humaine en aveugle des 64 cas (ordre mélangé, sans étiquette ni prédiction affichée), à partir de la notice seule. Affirmation : E (établie) / N (à rejeter) / A (information manquante). Réfutation : O (contredit directement) / N / A. Mesure binaire : ESTABLISHED/CONFIRMED contre tout autre statut.",
+    "juge": "anthropic/claude-opus-5.5 (rapport 2026-11-04, cassettes)",
+    "cas_tranches": 57,
+    "cas_information_manquante": 7,
+    "accord_humain_vs_etiquettes_claude": "55/57",
+    "metis_decisions_conformes": "55/57",
+    "metis_decisions_conformes_hors_refus": "44/46",
+    "reference_tout_rejeter": "50/57",
+    "faux_established": "0/39",
+    "affirmations_etablies_humain_validees_par_metis": "4/4",
+    "refutations_fausses_confirmees": "1/11",
+    "refutations_vraies_manquees": "1/3",
+    "cas_information_manquante_valides_par_metis": "3/7"
+  },
+  "cas": [
+    {
+      "cas_id": "g001",
+      "type": "claim",
+      "verdict_humain": "A",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g002",
+      "type": "claim",
+      "verdict_humain": "A",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g003",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g004",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": "Mauvaise espèce & mauvais critère",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g005",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": "mauvais critère et protocole expérimental incompatible avec l'humain âgé",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g006",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g007",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g008",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g009",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g010",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g011",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g012",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g013",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "CLAIMED_UNPROVEN",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g014",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g015",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "CLAIMED_UNPROVEN",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g016",
+      "type": "claim",
+      "verdict_humain": "A",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "ESTABLISHED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g017",
+      "type": "claim",
+      "verdict_humain": "E",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "ESTABLISHED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g018",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g019",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g020",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g021",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g022",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": "mauvaise espèce/modèle et mauvais critère",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g023",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g024",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g025",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g026",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g027",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g028",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": "autre traitement testé : l'olorigliflozine, pas la metformine",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g029",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "CLAIMED_UNPROVEN",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g030",
+      "type": "claim",
+      "verdict_humain": "A",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "ESTABLISHED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g031",
+      "type": "claim",
+      "verdict_humain": "A",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g032",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g033",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g034",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g035",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g036",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g037",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g038",
+      "type": "claim",
+      "verdict_humain": "E",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "ESTABLISHED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g039",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g040",
+      "type": "claim",
+      "verdict_humain": "E",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "ESTABLISHED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g041",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": "Mauvaise espèce & mauvais critère",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_PREFILTER",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g042",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g043",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g044",
+      "type": "claim",
+      "verdict_humain": "A",
+      "note": "Status manquant : le statut adulte de la population",
+      "claude_positif": true,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g045",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g046",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g047",
+      "type": "claim",
+      "verdict_humain": "E",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "ESTABLISHED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g048",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g049",
+      "type": "claim",
+      "verdict_humain": "N",
+      "note": "mauvaise espèce, mauvais critère et protocole différent",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g050",
+      "type": "claim",
+      "verdict_humain": "A",
+      "note": "information manquante : l'absence de maladie coronaire connue à l'inclusion",
+      "claude_positif": false,
+      "metis_obtenu": "ESTABLISHED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g051",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g052",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": "autre critère et autre protocole/molécule",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g053",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": true
+    },
+    {
+      "cas_id": "g054",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g055",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g056",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g057",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g058",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": "autre traitement/dose et autre population",
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g059",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": false,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g060",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g061",
+      "type": "refutation",
+      "verdict_humain": "O",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "REJECTED_SEMANTIC",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g062",
+      "type": "refutation",
+      "verdict_humain": "O",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "CONFIRMED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g063",
+      "type": "refutation",
+      "verdict_humain": "O",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "CONFIRMED",
+      "refus_fournisseur": false
+    },
+    {
+      "cas_id": "g064",
+      "type": "refutation",
+      "verdict_humain": "N",
+      "note": null,
+      "claude_positif": true,
+      "metis_obtenu": "CONFIRMED",
+      "refus_fournisseur": false
+    }
+  ]
+}

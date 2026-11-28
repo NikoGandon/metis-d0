@@ -8,7 +8,7 @@
 Orchestrateur multi-agents en Python où **les agents LLM proposent et des règles hors LLM décident**.
 Chaque citation extraite de PubMed, PMC Open Access ou arXiv est vérifiée **mot pour mot** dans le document source avant tout jugement sémantique ; sinon, elle est refusée.
 
-> **Périmètre & origine de ce dépôt** : instantané public extrait du dépôt de travail privé **Mêtis V2.2**, contenant l'implémentation complète, testée et exécutable de **D0 (audit documentaire)**, son harnais d'évaluation (64 cas, cassettes rejouables sans réseau), son API FastAPI et son packaging Docker. La partie **D1 (Forge d'outils en sandbox)** reste en développement privé.
+> **Périmètre & origine de ce dépôt** : instantané public extrait du dépôt de travail privé **Mêtis V2.2**, contenant l'implémentation complète, testée et exécutable de **D0 (audit documentaire)**, son harnais d'évaluation (64 cas validés à la main, cassettes rejouables sans réseau), son API FastAPI et son packaging Docker. La partie **D1 (Forge d'outils en sandbox)** reste en développement privé.
 
 ---
 
@@ -53,7 +53,26 @@ Détails complets : [docs/architecture.md](docs/architecture.md) et [docs/decisi
 
 ---
 
-## Résultats d'évaluation (gold set de 64 cas)
+## Résultats d'évaluation (64 cas réels, validés à la main)
+
+### Validation humaine en aveugle (28/11/2026)
+
+Les 64 cas ont été relus à la main **en aveugle** (ordre mélangé, sans étiquette ni prédiction affichée), à partir de la seule notice PubMed, avec une grille fixée à l'avance : affirmation **établie** / **à rejeter** / **information manquante** ; réfutation **contredit directement** / **non** / **information manquante**. Mesure binaire : `ESTABLISHED` (ou `CONFIRMED`) contre tout autre statut. Détail par cas : [evals/relecture_humaine_2026-11-28.json](evals/relecture_humaine_2026-11-28.json).
+
+| Métrique (`anthropic/claude-opus-5.5`, 57 cas tranchés) | Résultat |
+| :--- | :---: |
+| **Décisions conformes à la relecture humaine** | **96,5 %** (55/57) ; **95,7 %** hors refus fournisseur (44/46) |
+| *Référence : tout rejeter* | *87,7 %* (50/57) |
+| **Affirmations à rejeter validées à tort (faux `ESTABLISHED`)** | **0/39** |
+| Affirmations établies validées | 4/4 |
+| Réfutations : fausses confirmées / vraies manquées | 1/11 / 1/3 |
+| Cas « information manquante » validés par Mêtis | 3/7 |
+| Accord relecture humaine / étiquettes initiales de Claude | 55/57 |
+
+- Le jeu contient surtout des cas à rejeter : le chiffre à retenir est **0 faux `ESTABLISHED` sur 39**, à comparer à la référence « tout rejeter » (87,7 %).
+- Sur les 7 cas où la notice ne permet pas de vérifier un critère (population, plan d'étude…), Mêtis en valide 3. Pour un système qui privilégie la précision, ces cas devraient être rejetés : en les comptant comme tels, le taux de faux `ESTABLISHED` monte à 3/46 (6,5 %). C'est la principale piste d'amélioration du juge.
+
+### Mesure initiale contre les étiquettes proposées par Claude (04/11/2026)
 
 Le harnais [evals/run_evals.py](evals/run_evals.py) compare les juges D0 sur **64 cas réels** tirés de PubMed ([evals/gold_d0.jsonl](evals/gold_d0.jsonl) — 61 mesurés, 3 cas ambigus isolés, 12 catégories piégeuses : transposition animale, *in vitro*, mesurande/population/intervention voisins, protocole sans résultat, spéculation, plan observationnel, fausses et vraies réfutations).
 
@@ -77,7 +96,7 @@ Rapports complets : [evals/rapport_2026-11-04_opus.json](evals/rapport_2026-11-0
 3. **Détection d'un biais de modération API (`Opus`)** : sur les 13 refus de modération d'Opus sur sujets biomédicaux sensibles, **10 tombaient par hasard sur un cas à rejeter** (`nb_correct_par_refus = 10`). Séparer `exactitude_globale` et `exactitude_hors_refus` évite de sur-évaluer un modèle qui censure.
 4. **Économie du pré-filtre** : 8 cas sur 64 (12,5 %) sont filtrés avant tout appel LLM avec **0 % de faux rejets**.
 
-> **Limite méthodologique** : les 64 étiquettes de `evals/gold_d0.jsonl` ont été proposées par Claude (*« proposition Claude, à valider par l'opérateur »*) et n'ont pas encore été validées manuellement (`cas_valides_par_humain: 0`). Ces chiffres mesurent la cohérence du pipeline sur ce jeu interne, et non une vérité terrain validée par un humain ni une garantie clinique générale.
+> **Limite méthodologique** : les étiquettes de `evals/gold_d0.jsonl` ont été proposées par Claude, puis relues en aveugle par l'opérateur (accord 55/57, voir ci-dessus). Un seul relecteur, 64 cas : ces chiffres mesurent le comportement du pipeline sur ce jeu, pas une garantie clinique générale.
 
 ---
 
